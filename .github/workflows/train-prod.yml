@@ -13,7 +13,7 @@ jobs:
   train-prod:
     if: >-
       github.event.issue.pull_request != null &&
-      contains(github.event.comment.body, '/train-prod')
+      github.event.comment.body == '/train-prod'
     runs-on: ubuntu-latest
     environment: prod
 
